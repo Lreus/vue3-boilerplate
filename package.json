@@ -1,0 +1,30 @@
+{
+  "name": "newvue",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd ${APP_DIR:-.} && vite",
+    "build": "cd ${APP_DIR:-.} && vue-tsc --noEmit && vite build",
+    "type-check": "cd ${APP_DIR:-.} && vue-tsc --noEmit",
+    "test": "cd ${APP_DIR:-.} && vitest run",
+    "test:watch": "cd ${APP_DIR:-.} && vitest",
+    "preview": "cd ${APP_DIR:-.} && vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.32"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/test-utils": "^2.4.11",
+    "happy-dom": "^20.10.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.8",
+    "vite-plugin-vue-devtools": "^8.1.1",
+    "vitest": "^4.1.8",
+    "vue-tsc": "^3.3.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
